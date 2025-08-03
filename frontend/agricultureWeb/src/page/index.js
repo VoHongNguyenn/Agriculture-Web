@@ -1,0 +1,10 @@
+export { default as CustomerLayout } from "./CustomerLayout.jsx";
+export { default as HomePage } from "./HomePage.jsx";
+export { default as ProductsPage } from "./ProductsPage.jsx";
+export { default as SingleProductPage } from "./SingleProductPage.jsx";
+export { default as CartPage } from "./CartPage.jsx";
+export { default as LoginCustomerPage } from "./LoginCustomerPage.jsx";
+export { default as CustomerProfilePage } from "./CustomerProfilePage.jsx";
+export { default as CustomerOrderBillPage } from "./CustomerOrderBillPage.jsx";
+export { default as CheckoutPage } from "./CheckoutPage.jsx";
+export { default as IntroducePage } from "./IntroducePage.jsx";

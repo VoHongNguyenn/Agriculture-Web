@@ -1,0 +1,16 @@
+package com.hongnguyen.agriculture.repository;
+
+import com.hongnguyen.agriculture.entity.ProductEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ProductRepository extends JpaRepository<ProductEntity, Long> {
+    List<ProductEntity> findByStatusTrue();
+
+    List<ProductEntity> findByProductNameContaining(String name);
+
+    List<ProductEntity> findByCategoryId(int categoryId);
+
+    List<ProductEntity> findTop10ByStatusTrueOrderByPriceAsc();
+}

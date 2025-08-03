@@ -1,0 +1,10 @@
+export { default as Header } from "./Header.jsx";
+export { default as Footer } from "./Footer.jsx";
+export { default as Banner } from "./Banner.jsx";
+export { default as Difference } from "./Difference.jsx";
+export { default as FeaturedProduct } from "./FeaturedProduct.jsx";
+export { default as NewProducts } from "./NewProducts.jsx";
+export { default as CustomerComment } from "./CustomerComment.jsx";
+export { default as CartItem } from "./CartItem.jsx";
+export { default as Partner } from "./Partner.jsx";
+export { default as SalerProduct } from "./SalerProduct.jsx";
